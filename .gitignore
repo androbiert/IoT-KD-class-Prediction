@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+saved_models/
+outputs/
+plots/
+*.pdf
+*.npz
